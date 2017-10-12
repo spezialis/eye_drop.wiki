@@ -1,4 +1,4 @@
-# Eye Drop debug with a computer and a smartphone
+# Smartwatch debug over Bluetooth
 You need to use an Android smartphone and download [Android Wear](https://play.google.com/store/apps/details?id=com.google.android.wearable.app&hl=it).
 
 ## Smartphone
