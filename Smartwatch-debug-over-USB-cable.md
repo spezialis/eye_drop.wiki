@@ -1,5 +1,7 @@
-## Smartwatch debug inside the Terminal:
-Connect the Android smartwatch with a USB cable to the computer, don't forget to activate the debug mode on the smartwatch.
+1. Connect the Android smartwatch with a USB cable to the computer, don't forget to activate the debug mode on the smartwatch.
+
+2. Open Terminal.
+
 - adb commands:
 ```
 adb help
