@@ -5,10 +5,10 @@
 [[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131322.png|alt=screenshot]]
 
 2 - Open Android Wear **settings**
-/Screenshot_20170906-131329 2.png
+[[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131329 2.png.png|alt=screenshot]]
 
 3 - Get the name of the smartwatch you need to debug
-/Screenshot_20170906-131334 2.png
+[[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131334 2.png|alt=screenshot]]
 
 | Device Name | App Name (bottle color)|
 |:--|:--|
@@ -17,10 +17,10 @@
 | 0215 | red |
 
 4 - Scroll down to **Debugging over Bluetooth** and click on **Device to Debug**
-/Screenshot_20170906-131348.png
+[[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131348.png|alt=screenshot]]
 
 5 - Select which device you want to debug
-/Screenshot_20170906-131355.png
+[[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131355.png|alt=screenshot]]
 
 6 - Open the **Terminal**
 
@@ -38,8 +38,8 @@ adb forward tcp:4444 localabstract:/adb-hub
 adb connect 127.0.0.1:4444
 ```
 
-If the smartwatch and the smartphone are connected via bluetooth, you should se on the **Android Wear** application that the **Host** and the **Target** are connected.
-/Screenshot_20170906-131348 2.png
+If the smartwatch and the smartphone are connected via Bluetooth, you should see on the **Android Wear** application that the **Host** and the **Target** are connected.
+[[https://github.com/spezialis/eye_drop/blob/master/readme_data/screenshots/Screenshot_20170906-131348 2.png|alt=screenshot]]
 
 - Start activity on device:
 
