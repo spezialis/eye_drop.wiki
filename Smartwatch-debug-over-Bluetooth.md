@@ -1,5 +1,6 @@
-# Smartwatch debug over Bluetooth
-You need to use an Android smartphone and download [Android Wear](https://play.google.com/store/apps/details?id=com.google.android.wearable.app&hl=it).
+You need to use an Android smartphone and install [Android Wear](https://play.google.com/store/apps/details?id=com.google.android.wearable.app&hl=it) from the Google play store.
+
+Follow the instruction above to connect the smartwatch and the smartphone after connecting the smartphone to the computer over USB cable.
 
 ## Smartphone
 1 - Open the Android Wear app
