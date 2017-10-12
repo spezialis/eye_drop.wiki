@@ -1,4 +1,4 @@
-You need to use an Android smartphone and install [Android Wear](https://play.google.com/store/apps/details?id=com.google.android.wearable.app&hl=it) from the Google play store.
+You need to use an Android smartphone and install [Android Wear](https://play.google.com/store/apps/details?id=com.google.android.wearable.app&hl=it) from Google play store. Don't forget to [enable developer mode](https://github.com/spezialis/eye_drop/wiki/Enable-developer-mode).
 
 Follow the instruction above to connect the smartwatch and the smartphone after connecting the smartphone to the computer over USB cable.
 
