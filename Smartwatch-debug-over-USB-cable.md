@@ -1,4 +1,4 @@
-1. Connect the Android smartwatch with a USB cable to the computer, don't forget to activate the debug mode on the smartwatch.
+Connect the Android smartwatch with a USB cable to the computer. Don't forget to [enable developer mode](https://github.com/spezialis/eye_drop/wiki/Enable-developer-mode) on the smartwatch.
 
 2. Open Terminal.
 
