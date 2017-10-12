@@ -2,6 +2,7 @@
 
 2. Open Terminal.
 
+## Commands
 - adb commands:
 ```
 adb help
